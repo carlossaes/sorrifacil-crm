@@ -617,3 +617,109 @@
   text-align: center;
   padding: 20px 0;
 }
+
+/* ---------- Responsivo (mobile) ---------- */
+
+@media (max-width: 640px) {
+  .topbar {
+    padding: 10px 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .marca h1 {
+    font-size: 15px;
+  }
+
+  .marca span {
+    font-size: 10px;
+  }
+
+  .marca-logo {
+    width: 28px;
+    height: 28px;
+  }
+
+  .acoes {
+    gap: 8px;
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .botao-upload,
+  .botao-novo-lead {
+    padding: 8px 12px;
+    font-size: 12.5px;
+  }
+
+  .mensagem {
+    padding: 8px 14px;
+    font-size: 12.5px;
+  }
+
+  .kanban {
+    padding: 12px;
+    gap: 12px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .coluna {
+    min-width: 86vw;
+    max-width: 86vw;
+    scroll-snap-align: start;
+    max-height: none;
+  }
+
+  .coluna-cards {
+    max-height: calc(100vh - 230px);
+  }
+
+  .modal {
+    width: 100vw;
+    height: 100vh;
+    max-width: 100vw;
+    max-height: 100vh;
+    border-radius: 0;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-fases {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .chip-fase {
+    flex-shrink: 0;
+  }
+
+  .modal-abas {
+    overflow-x: auto;
+  }
+
+  .modal-abas button {
+    flex-shrink: 0;
+    padding: 10px 8px;
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 380px) {
+  .marca span {
+    display: none;
+  }
+
+  .botao-novo-lead {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .botao-upload {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+}
